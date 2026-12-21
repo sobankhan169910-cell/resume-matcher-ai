@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "Senior Frontend Engineer", "required_skills": ["ReactJS", "typescript", "GIT"], "preferred_skills": ["Node.js", "javascript"], "created_at": "2026-01-04T10:20:59Z"}
+{"job_id": "J002", "title": "DevOps Engineer", "required_skills": ["aws", "Python"], "preferred_skills": ["DOCKER", "git "], "created_at": "2026-01-06T04:39:31Z"}
+{"job_id": "J003", "title": "Junior Frontend Engineer", "required_skills": ["typescript", "React.js"], "preferred_skills": ["git"], "created_at": "2026-01-06T18:31:17Z"}
+{"job_id": "J004", "title": "Full Stack Developer", "required_skills": ["git", " MongoDB"], "preferred_skills": ["Sql"], "created_at": "2026-01-07T03:15:35Z"}
+{"job_id": "J005", "title": "Java Developer", "required_skills": ["git", "SQL", "docker"], "preferred_skills": ["postgresql", "Java"], "created_at": "2026-01-07T09:08:15Z"}
+{"job_id": "J006", "title": "Junior ML Engineer", "required_skills": ["Scikit Learn", "python", "Pandas"], "preferred_skills": ["machine-learning", "Docker"], "created_at": "2026-01-07T23:41:03Z"}
+{"job_id": "J007", "title": "ML Engineer", "required_skills": ["docker", "Pandas", "Machine Learning"], "preferred_skills": ["sklearn"], "created_at": "2026-01-11T06:18:36Z"}
+{"job_id": "J008", "title": "Java Developer", "required_skills": ["sql", "PostgreSQL"], "preferred_skills": ["Docker"], "created_at": "2026-01-14T05:58:07Z"}
+{"job_id": "J009", "title": "Data Analyst", "required_skills": ["python", "pandas"], "preferred_skills": ["Power BI", "sql", "MS Excel"], "created_at": "2026-01-15T20:35:46Z"}
+{"job_id": "J010", "title": "Junior Data Analyst", "required_skills": ["Sql", "Python3"], "preferred_skills": ["power bi", "Pandas"], "created_at": "2026-01-19T16:56:50Z"}
+{"job_id": "J011", "title": "Full Stack Developer", "required_skills": ["Docker", "sql"], "preferred_skills": ["MongoDB", "React", "GIT"], "created_at": "2026-01-20T08:11:07Z"}
+{"job_id": "J012", "title": "Java Developer", "required_skills": ["Git", "PostgreSQL"], "preferred_skills": ["Docker"], "created_at": "2026-01-24T03:12:18Z"}
+{"job_id": "J013", "title": "Frontend Engineer", "required_skills": ["NodeJS", "git"], "preferred_skills": ["TYPESCRIPT", "React"], "created_at": "2026-01-27T03:19:13Z"}
+{"job_id": "J014", "title": "Senior Frontend Engineer", "required_skills": ["ReactJS", "git"], "preferred_skills": ["JavaScript", "ts"], "created_at": "2026-01-30T15:48:15Z"}
+{"job_id": "J015", "title": "DevOps Engineer", "required_skills": ["Amazon Web Services", "Git", "python", "Docker"], "preferred_skills": ["kubernetes"], "created_at": "2026-02-04T18:38:47Z"}
+{"job_id": "J016", "title": "DevOps Engineer", "required_skills": ["Amazon Web Services", "git", "Kubernetes"], "preferred_skills": ["docker "], "created_at": "2026-02-09T05:04:12Z"}
+{"job_id": "J017", "title": "Junior ML Engineer", "required_skills": ["python", "PANDAS"], "preferred_skills": ["machine-learning", "docker"], "created_at": "2026-02-14T19:42:27Z"}
+{"job_id": "J018", "title": "Java Developer", "required_skills": ["postgresql", "Java", "docker"], "preferred_skills": ["Git", "sql"], "created_at": "2026-02-20T19:26:54Z"}
+{"job_id": "J019", "title": "Senior Data Analyst", "required_skills": ["Power BI", "python"], "preferred_skills": ["Sql"], "created_at": "2026-02-27T00:06:08Z"}
+{"job_id": "J020", "title": "Senior Backend Engineer", "required_skills": ["python", "Amazon Web Services"], "preferred_skills": ["FastAPI"], "created_at": "2026-02-28T18:55:45Z"}
+{"job_id": "J021", "title": "Full Stack Developer", "required_skills": ["GIT", "NodeJS", "React.js"], "preferred_skills": ["javascript", "docker", "Mongo"], "created_at": "2026-03-03T01:57:07Z"}
+{"job_id": "J022", "title": "Senior Java Developer", "required_skills": ["Docker", "GIT ", "sql"], "preferred_skills": ["java"], "created_at": "2026-03-05T11:43:29Z"}
+{"job_id": "J023", "title": "Senior Data Analyst", "required_skills": ["python", " SQL"], "preferred_skills": ["MS Excel"], "created_at": "2026-03-08T17:21:53Z"}
+{"job_id": "J024", "title": "ML Engineer", "required_skills": ["docker", "sql", "Machine Learning", "scikit-learn"], "preferred_skills": ["Python"], "created_at": "2026-03-15T01:51:19Z"}
+{"job_id": "J025", "title": "Senior Backend Engineer", "required_skills": ["aws", "Django "], "preferred_skills": ["docker ", "FastAPI", "Python", "SQL"], "created_at": "2026-03-16T07:11:56Z"}
+{"job_id": "J026", "title": "Frontend Engineer", "required_skills": ["git", "ReactJS"], "preferred_skills": ["NodeJS", "JS"], "created_at": "2026-03-16T11:50:41Z"}
+{"job_id": "J027", "title": "Data Analyst", "required_skills": [" PowerBI", "Python3", "SQL"], "preferred_skills": ["MS Excel"], "created_at": "2026-03-25T13:50:21Z"}
+{"job_id": "J028", "title": "Backend Engineer", "required_skills": ["Amazon Web Services", "django "], "preferred_skills": ["Python", " GIT", "Fast API"], "created_at": "2026-03-27T22:27:40Z"}
+{"job_id": "J029", "title": "Senior Full Stack Developer", "required_skills": ["SQL", "JAVASCRIPT", "docker", "GIT"], "preferred_skills": ["Mongo"], "created_at": "2026-03-29T09:41:25Z"}
+{"job_id": "J030", "title": "Junior Frontend Engineer", "required_skills": ["typescript ", "javascript"], "preferred_skills": ["ReactJS"], "created_at": "2026-03-31T06:09:12Z"}
+{"job_id": "J031", "title": "Junior DevOps Engineer", "required_skills": ["Git", "AWS", "Python"], "preferred_skills": ["kubernetes", "DOCKER"], "created_at": "2026-04-01T11:49:08Z"}
+{"job_id": "J032", "title": "Senior Frontend Engineer", "required_skills": ["git", "JS"], "preferred_skills": ["nodejs ", "React.js"], "created_at": "2026-04-06T00:29:46Z"}
+{"job_id": "J033", "title": "Senior Data Analyst", "required_skills": ["pandas ", "Power BI", "SQL"], "preferred_skills": ["MS Excel"], "created_at": "2026-04-06T04:43:56Z"}
+{"job_id": "J034", "title": "DevOps Engineer", "required_skills": ["git", "Python", "docker"], "preferred_skills": ["Amazon Web Services"], "created_at": "2026-04-06T13:45:36Z"}
+{"job_id": "J035", "title": "Junior DevOps Engineer", "required_skills": ["Amazon Web Services", " Git", "docker", "Python "], "preferred_skills": ["Kubernetes"], "created_at": "2026-04-07T13:27:49Z"}
+{"job_id": "J036", "title": "Senior DevOps Engineer", "required_skills": ["Kubernetes", "Docker"], "preferred_skills": ["git"], "created_at": "2026-04-07T16:22:39Z"}
+{"job_id": "J037", "title": "Senior ML Engineer", "required_skills": ["Machine Learning", "Docker ", "Python"], "preferred_skills": ["scikit-learn", "pandas"], "created_at": "2026-04-07T17:28:36Z"}
+{"job_id": "J038", "title": "Junior Data Analyst", "required_skills": ["SQL", "Excel"], "preferred_skills": ["PowerBI", "python", "pandas"], "created_at": "2026-04-09T00:30:50Z"}
+{"job_id": "J039", "title": "Senior Java Developer", "required_skills": ["postgresql", "SQL", "JAVA"], "preferred_skills": ["Docker", "Git"], "created_at": "2026-04-11T23:08:15Z"}
+{"job_id": "J040", "title": "Senior ML Engineer", "required_skills": ["Sql", "docker "], "preferred_skills": ["sklearn"], "created_at": "2026-04-15T23:02:51Z"}
+{"job_id": "J041", "title": "Frontend Engineer", "required_skills": ["GIT", "NODEJS", "ReactJS", "JavaScript"], "preferred_skills": ["TYPESCRIPT"], "created_at": "2026-04-16T07:56:41Z"}
+{"job_id": "J042", "title": "ML Engineer", "required_skills": ["Sql", "machine-learning"], "preferred_skills": ["Python3", "Pandas", "Docker"], "created_at": "2026-04-17T03:26:02Z"}
+{"job_id": "J043", "title": "Java Developer", "required_skills": ["docker", "sql", "Postgres", " git"], "preferred_skills": ["Java"], "created_at": "2026-04-28T09:33:55Z"}
+{"job_id": "J044", "title": "Frontend Engineer", "required_skills": ["JS", "ReactJS", "GIT"], "preferred_skills": ["TypeScript"], "created_at": "2026-05-01T18:34:30Z"}
+{"job_id": "J045", "title": "Senior Data Analyst", "required_skills": ["pandas", "Sql"], "preferred_skills": ["power bi"], "created_at": "2026-05-02T00:28:28Z"}
+{"job_id": "J046", "title": "Full Stack Developer", "required_skills": ["NodeJS", "JavaScript", "sql"], "preferred_skills": ["React.js", "git ", "Mongo", "docker"], "created_at": "2026-05-03T00:25:16Z"}
+{"job_id": "J047", "title": "Senior DevOps Engineer", "required_skills": ["Kubernetes", "Python3", "AWS", "Git"], "preferred_skills": ["docker"], "created_at": "2026-05-09T08:51:32Z"}
+{"job_id": "J048", "title": "Junior DevOps Engineer", "required_skills": ["Python", "AWS"], "preferred_skills": ["git "], "created_at": "2026-05-09T13:34:41Z"}
+{"job_id": "J049", "title": "Senior DevOps Engineer", "required_skills": ["Kubernetes", "docker", "Python", "Git"], "preferred_skills": ["AWS"], "created_at": "2026-05-12T16:12:35Z"}
+{"job_id": "J050", "title": "ML Engineer", "required_skills": ["sklearn", "Machine Learning"], "preferred_skills": ["Docker", "Pandas"], "created_at": "2026-05-12T21:19:18Z"}
+{"job_id": "J051", "title": "Full Stack Developer", "required_skills": ["Mongo", "JavaScript", "GIT", "ReactJS"], "preferred_skills": ["SQL"], "created_at": "2026-05-24T06:23:22Z"}
+{"job_id": "J052", "title": "Senior DevOps Engineer", "required_skills": ["Kubernetes", "Python"], "preferred_skills": ["Git"], "created_at": "2026-05-26T22:45:19Z"}
+{"job_id": "J053", "title": "Junior ML Engineer", "required_skills": ["python", "Sql"], "preferred_skills": ["Pandas", "scikit-learn", "Machine Learning", "Docker"], "created_at": "2026-05-28T14:39:20Z"}
+{"job_id": "J054", "title": "Full Stack Developer", "required_skills": ["React.js", "sql", "GIT", "Node.js "], "preferred_skills": ["mongo ", "Docker"], "created_at": "2026-05-29T08:20:04Z"}
+{"job_id": "J055", "title": "Senior DevOps Engineer", "required_skills": ["GIT", "docker"], "preferred_skills": ["AWS", "Python"], "created_at": "2026-05-30T01:08:43Z"}
+{"job_id": "J056", "title": "Frontend Engineer", "required_skills": ["JAVASCRIPT", "typescript", "ReactJS "], "preferred_skills": ["NodeJS"], "created_at": "2026-06-03T22:23:46Z"}
+{"job_id": "J057", "title": "Senior Frontend Engineer", "required_skills": ["TypeScript", "GIT"], "preferred_skills": ["javascript"], "created_at": "2026-06-07T04:27:27Z"}
+{"job_id": "J058", "title": "Backend Engineer", "required_skills": ["postgresql", "Amazon Web Services", "Sql "], "preferred_skills": ["git"], "created_at": "2026-06-11T05:32:11Z"}
+{"job_id": "J059", "title": "Senior Backend Engineer", "required_skills": ["git", "Amazon Web Services", "django", " fastapi"], "preferred_skills": ["Python3"], "created_at": "2026-06-15T14:40:56Z"}
+{"job_id": "J060", "title": "Frontend Engineer", "required_skills": [" Git", "javascript ", "node js"], "preferred_skills": ["REACT", "typescript"], "created_at": "2026-06-16T22:21:48Z"}
