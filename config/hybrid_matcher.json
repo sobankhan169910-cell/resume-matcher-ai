@@ -1,0 +1,28 @@
+{
+  "weights": {
+    "mandatory_skill_coverage": 0.55,
+    "preferred_skill_coverage": 0.20,
+    "text_similarity_cosine": 0.15,
+    "experience_alignment": 0.10
+  },
+  "guardrails": {
+    "mandatory_coverage_cap_threshold": 0.50,
+    "mandatory_coverage_cap_score": 55.0
+  },
+  "text_similarity": {
+    "sublinear_tf": true,
+    "ngram_range": [1, 2],
+    "stop_words": "english"
+  },
+  "experience": {
+    "default_alignment": 1.0,
+    "entry_level_max_years": 2.0,
+    "experienced_min_years": 3.0,
+    "under_exp_penalty_per_year": 0.20,
+    "over_exp_penalty_per_year": 0.0,
+    "fresh_grad_years_default": 0.0,
+    "experienced_years_default": 3.0
+  },
+  "score_scale": 100.0,
+  "score_rounding": 2
+}
